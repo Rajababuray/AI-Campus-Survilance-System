@@ -1,0 +1,10 @@
+streamlit
+transformers
+ultralytics
+torch
+torchvision
+accelerate
+opencv-python
+pandas
+plotly
+pillow
